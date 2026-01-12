@@ -1,11 +1,24 @@
+# CMS Website Development
 
-  # CMS Website Development
+## Description
+A frontend CMS (Content Management System) website developed using React and Vite.
+The project focuses on building a modern, responsive user interface using component-based architecture.
 
-  This is a code bundle for CMS Website Development. The original project is available at https://www.figma.com/design/de0Z0sIX8pOedxDGbV3Oeq/CMS-Website-Development.
+## Technologies Used
+- React
+- Vite
+- HTML
+- CSS
+- JavaScript / TypeScript
 
-  ## Running the code
+## Features
+- Responsive UI
+- Reusable components
+- Clean and modular code structure
 
-  Run `npm i` to install the dependencies.
-
-  Run `npm run dev` to start the development server.
-  
+## How to Run
+1. Install Node.js (LTS)
+2. Install dependencies:
+   npm install
+3. Start development server:
+   npm run dev
